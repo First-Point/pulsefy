@@ -4,7 +4,7 @@
 
 Pulsefy is a camera based heart rate monitor app for iPhone developed by First Point (First Point Yazılım Limited Şirketi, Ankara, Turkey). Place a fingertip over the camera with the flash on and the app reads your pulse in real time using photoplethysmography (PPG), the same principle behind pulse oximeters and smartwatch sensors. Everything is measured and stored on the phone. On firstpoint.com.tr the app is also referred to as HeartRateMonitor.
 
-[![Download on the App Store](https://img.shields.io/badge/App%20Store-iOS-000000?logo=apple&logoColor=white)](https://apps.apple.com/us/app/pulsefy-heart-rate-monitor/id6774250503)
+[![Download on the App Store](https://img.shields.io/badge/App%20Store-iOS-000000?logo=apple&logoColor=white)](https://apps.apple.com/us/app/pulsefy-heart-rate-monitor/id6774250503?pt=127606142&ct=github-pulsefy-readme&mt=8)
 
 > This repository holds the public product documentation for Pulsefy.
 
@@ -16,7 +16,7 @@ Pulsefy is a camera based heart rate monitor app for iPhone developed by First P
 | Platforms | iOS (iPhone) |
 | Price | Free, no ads, no in-app purchases |
 | Category | Health & Fitness |
-| Website | https://firstpoint.com.tr/apps/heartratemonitor |
+| Website | [https://firstpoint.com.tr/apps/heartratemonitor](https://firstpoint.com.tr/apps/heartratemonitor?utm_source=github&utm_medium=readme&utm_campaign=pulsefy) |
 | Privacy policy | https://firstpoint.com.tr/heartratemonitor/privacy-policy.html |
 | Terms | https://firstpoint.com.tr/heartratemonitor/terms-of-service.html |
 | Accessibility | https://firstpoint.com.tr/apps/heartratemonitor/accessibility |
@@ -52,7 +52,7 @@ Simple mode shows the BPM with a minimal screen. Advanced mode adds the live wav
 **Is it free?**
 Yes. Pulsefy is free with no ads, no subscriptions and no in-app purchases.
 
-More questions are answered at https://firstpoint.com.tr/apps/heartratemonitor.
+More questions are answered at [https://firstpoint.com.tr/apps/heartratemonitor](https://firstpoint.com.tr/apps/heartratemonitor?utm_source=github&utm_medium=readme&utm_campaign=pulsefy).
 
 ## Screenshots
 
@@ -70,9 +70,9 @@ More questions are answered at https://firstpoint.com.tr/apps/heartratemonitor.
 
 ## Official links
 
-- Website: https://firstpoint.com.tr/apps/heartratemonitor
-- Company: https://firstpoint.com.tr and https://github.com/First-Point
-- App Store: https://apps.apple.com/us/app/pulsefy-heart-rate-monitor/id6774250503
+- Website: [https://firstpoint.com.tr/apps/heartratemonitor](https://firstpoint.com.tr/apps/heartratemonitor?utm_source=github&utm_medium=readme&utm_campaign=pulsefy)
+- Company: [https://firstpoint.com.tr](https://firstpoint.com.tr?utm_source=github&utm_medium=readme&utm_campaign=pulsefy) and https://github.com/First-Point
+- App Store: [https://apps.apple.com/us/app/pulsefy-heart-rate-monitor/id6774250503](https://apps.apple.com/us/app/pulsefy-heart-rate-monitor/id6774250503?pt=127606142&ct=github-pulsefy-readme&mt=8)
 - Machine-readable facts: [app.json](app.json)
 
 ## License
